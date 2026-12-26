@@ -1,6 +1,10 @@
 # Project DIVA F 2nd — Traducción al Español (BLES02029 / PS3 / RPCS3)
 
 Traducción al español neutro/latino de **Hatsune Miku: Project DIVA F 2nd** (Europa, BLES02029, APP_VER 01.01), incluyendo juego base y los 17 DLCs activos de NPEB02013.
+<img width="1669" height="938" alt="image" src="https://github.com/user-attachments/assets/bb36219a-a6c8-4f0e-ab18-046d7c714bd4" />
+<img width="1661" height="937" alt="Captura de pantalla 2026-12-26 160351" src="https://github.com/user-attachments/assets/9ae493a7-ee69-415d-8bc6-244831a6429c" />
+<img width="1667" height="928" alt="Captura de pantalla 2026-12-26 160441" src="https://github.com/user-attachments/assets/51a93fbc-c692-4a04-88de-66d3b9819332" />
+<img width="1662" height="930" alt="Captura de pantalla 2026-12-26 160224" src="https://github.com/user-attachments/assets/30e4b830-9194-4fb4-a461-c4081a1487f8" />
 
 ## Descargas
 
@@ -39,4 +43,4 @@ Ver guías detalladas en `docs/`.
 
 ## Créditos
 Traducción e integración: OldKid. Herramientas: UnPSARC_v2.7 y scripts propios. Juego original: SEGA / Crypton Future Media.
-<img width="1669" height="938" alt="image" src="https://github.com/user-attachments/assets/bb36219a-a6c8-4f0e-ab18-046d7c714bd4" />
+
