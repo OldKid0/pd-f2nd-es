@@ -5,6 +5,7 @@ Traducción al español neutro/latino de **Hatsune Miku: Project DIVA F 2nd** (E
 <img width="1661" height="937" alt="Captura de pantalla 2026-12-26 160351" src="https://github.com/user-attachments/assets/9ae493a7-ee69-415d-8bc6-244831a6429c" />
 <img width="1667" height="928" alt="Captura de pantalla 2026-12-26 160441" src="https://github.com/user-attachments/assets/51a93fbc-c692-4a04-88de-66d3b9819332" />
 <img width="1662" height="930" alt="Captura de pantalla 2026-12-26 160224" src="https://github.com/user-attachments/assets/30e4b830-9194-4fb4-a461-c4081a1487f8" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ed40da59-7bbb-493f-a8d5-c1d1f21ab200" />
 
 ## Descargas
 
