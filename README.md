@@ -39,3 +39,4 @@ Ver guías detalladas en `docs/`.
 
 ## Créditos
 Traducción e integración: OldKid. Herramientas: UnPSARC_v2.7 y scripts propios. Juego original: SEGA / Crypton Future Media.
+<img width="1669" height="938" alt="image" src="https://github.com/user-attachments/assets/bb36219a-a6c8-4f0e-ab18-046d7c714bd4" />
