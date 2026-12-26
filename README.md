@@ -3,11 +3,15 @@
 Traducción al español neutro/latino de **Hatsune Miku: Project DIVA F 2nd** (Europa, BLES02029, APP_VER 01.01), incluyendo juego base y los 17 DLCs activos de NPEB02013.
 
 ## Descargas
-Revisa la pestaña [Releases](../../releases):
-- `data_v4.psarc` — juego base traducido (o instrucciones para regenerarlo)
-- `dlc_es_v1.zip` — 17 `.str` de DLCs traducidos
 
-SHA-256 de `data_v4.psarc`:
+En la pestaña [Releases](../../releases):
+
+- `base_patch_v4.zip` — **parche base (~195 KB)**: genera `data_v4.psarc` a partir de tu `data.psarc` original de BLES02029. Incluye script y `.bat` para Windows (requiere Python 3).
+- `dlc_es_v1.zip` — 17 DLCs traducidos (`dlcXXX_str_array_en.str`).
+
+Instrucciones paso a paso dentro de cada ZIP (`LEEME.txt`) y en `docs/INSTALL_RPCS3.md`.
+
+SHA-256 de `data_v4.psarc` resultante:
 `18cdec7617ed9066a4862b0e032d280b701d66508dc0a446ccbf509559b7b763`
 
 ## Instalación rápida (RPCS3)
