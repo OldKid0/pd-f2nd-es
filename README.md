@@ -34,7 +34,6 @@ Ver guías detalladas en `docs/`.
 ## Notas
 - No se incluyen créditos ni `.edat` modificados.
 - Romaji y créditos `[En]...` se conservan intactos.
-- Fix de 60 FPS no incluido (firmado solo para versión USA).
 
 ## Créditos
 Traducción e integración: ElXDP. Herramientas: UnPSARC_v2.7 y scripts propios. Juego original: SEGA / Crypton Future Media.
