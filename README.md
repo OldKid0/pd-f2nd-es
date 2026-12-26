@@ -44,5 +44,8 @@ Ver guías detalladas en `docs/`.
 - Romaji y créditos `[En]...` se conservan intactos.
 
 ## Créditos
-Traducción e integración: OldKid. Herramientas: UnPSARC_v2.7 y scripts propios. Juego original: SEGA / Crypton Future Media.
 
+- **Traducción, integración y pruebas:** OldKid
+- **Asistencia de IA para traducción, revisión y scripting:** Gemini, OpenCode y DeepSeek (como herramientas de apoyo)
+- **Herramientas base:** UnPSARC_v2.7 y scripts propios
+- **Juego original:** SEGA / Crypton Future Media
