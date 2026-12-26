@@ -1,0 +1,15 @@
+dist/
+*.psarc
+*.psarc.bak
+*.psarc.prev
+*.STR
+*.str
+*.farc
+*.PPR
+*.bin
+*.bak
+*.bak_*
+*.tmp
+__pycache__/
+*.pyc
+dev_hdd0/
